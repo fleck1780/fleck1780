@@ -19,7 +19,7 @@
 <img alt="Static Badge" src="https://img.shields.io/badge/JOSM-B45309?style=for-the-badge&logo=openstreetmap&logoColor=white">
   <br/>
   <!-- Ligne 3 : LinkedIn tout seul en bas -->
-<a href="https://www.linkedin.com/in/clementine-constansgavarry"><img alt="Static Badge" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/clementine-constansgavarry"><img alt="Static Badge" src="https://img.shields.io/badge/LinkedIn%20%E2%86%97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </div>
 
 
